@@ -20,4 +20,6 @@ Estrutura Básica:
   - Seguir os passos do video/documento do tutorial onde instalamos o Kafka
 
 - Testes e Exemplos
-  - ???
+
+
+- Throughput é importante
