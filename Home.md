@@ -8,8 +8,11 @@ Explicar quem somos, qual o objetivo desse tutorial
 
 
 - Explicando como o kafka funciona/conceitos básicos
-  - Tópicos, Partições e offsets
-  - 
+  - Tópicos e Brokers
+  - Produtores
+  - Consumidores
+
+- ZooKeeper
 
 - Workflow
 
