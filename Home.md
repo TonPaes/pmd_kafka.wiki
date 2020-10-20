@@ -4,7 +4,7 @@ Estrutura Básica:
 - Introdução
   - Explicar quem somos, qual o objetivo desse tutorial
 
-- O que é o Kafka?
+- Vantagens do Kafka
   - Explicar o que é o Kafka e alguns casos de uso
 
 - Explicando como o kafka funciona/conceitos básicos
