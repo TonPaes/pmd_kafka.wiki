@@ -8,6 +8,7 @@ Explicar quem somos, qual o objetivo desse tutorial
 
 
 - Explicando como o kafka funciona/conceitos básicos
+> > asda
 
 - Workflow
 
