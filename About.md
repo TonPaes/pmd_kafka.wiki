@@ -1,2 +1,0 @@
-Alunos envolvidos:
-Nós
