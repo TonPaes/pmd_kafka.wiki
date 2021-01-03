@@ -1,1 +1,1 @@
-Welcome to the pmd_kafka wiki!
+Introdução basica do que temos que fazer, talvez uns hiperlinks para as outras páginas do tutorial
