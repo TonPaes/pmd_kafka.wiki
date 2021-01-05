@@ -8,8 +8,14 @@ São os responsáveis por ler os dados em um tópico contido em um _Kafka cluste
 Consumidores são resilientes e sabem como se recuperar de uma falha de um _broker_.
 
 ## Tópicos.
-Tópicos são fluxos de dados, são identificadores em comum das mensagens que dizem que elas pertencem ao mesmo assunto, isso determina vários aspectos de como um _Kafka cluster_ é organizado, como Offsets, Replicação e partições, já que tópicos são sem dúvida um dos principais pontos da arquitetura.
+Tópicos são fluxos de dados, identificados pelos seus nomes são identificadores em comum das mensagens que dizem que elas pertencem ao mesmo assunto, isso determina vários aspectos de como um _Kafka cluster_ é organizado, como Offsets, Replicação e partições, já que tópicos são sem dúvida um dos principais pontos da arquitetura.
+
 ## Partições.
-## Offsets.
-## Replicação.
+Partições são agrupamentos de mensagens dentro dos _brokers_, são como os tópicos são dividido entre os brokers, importantes para garantir que as mensagens estejam distribuídas e organizadas assim como garantir a replicação de tópicos. Eles são organizado por offsets, e sempre que são lidos por consumidores são lidos em ordem, e também servem para marcar até onde um consumidor deve ler.
+
+## Replicação de tópicos.
+Para garantir a resiliência de um _Kafka cluster_,  as partições de um tópico são replicadas  assim garantido que se um _broker_ falhar dados não serão perdidos  e serão servidos aos consumidores, normalmente você ira querer ter 3 réplicas de uma partição, uma delas sendo a líder funcionando normalmente recebendo mensagens de um produtor e sendo lido por um consumidor, já as outras duas são responsáveis por se manterem sincronizadas com o líder, e assumir o papel dele caso ele falhe.
+
 ## Brokers.
+
+![Diagrama representando os conceitos do Kafka e suas interações](https://imgur.com/iBNPMYE)
