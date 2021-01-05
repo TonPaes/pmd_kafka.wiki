@@ -8,7 +8,7 @@ São os responsáveis por ler os dados em um tópico contido em um _Kafka cluste
 Consumidores são resilientes e sabem como se recuperar de uma falha de um _broker_.
 
 ## Tópicos.
-Tópicos são fluxos de dados, são agrupamentos de mensagens 
+Tópicos são fluxos de dados, são identificadores em comum das mensagens que dizem que elas pertencem ao mesmo assunto, isso determina vários aspectos de como um _Kafka cluster_ é organizado, como Offsets, Replicação e partições, já que tópicos são sem dúvida um dos principais pontos da arquitetura.
 ## Partições.
 ## Offsets.
 ## Replicação.
