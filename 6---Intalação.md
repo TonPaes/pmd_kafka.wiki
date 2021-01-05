@@ -1,5 +1,5 @@
 # Instalando Kafka no sou computador
-Nesta sessão vamos mostrar como instalar Kafka localmente em uma máquina Linux passo a passo. Ao final desta sessão você vai conseguir criar um servidor do Kafka, um tópico, um consumidor e um produtor, podendo assim mandar mensagens no produtor via terminal e observar as mensagens aparecendo no terminal do consumidor.
+Nesta sessão vamos mostrar como instalar Kafka localmente em uma máquina Linux passo a passo.
 
 ## Baixando arquivos
 Para instalar Kafka corretamente, a máquina em que o programa será instalado deve possuir a versão mais recente do JDK (java development kit). Você consegue baixar o JDK no seguinte [link](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Caso a sua máquina já possua uma versão atualizada do JDK, não é necessário baixar o JDK.
