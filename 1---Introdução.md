@@ -1,6 +1,8 @@
 ## Quem somos nós
 Somos alunos da UFSCar Campus Sorocaba que estão cursando Ciências da Computação. Este é o nosso trabalho de Processamento Massivo de Dados onde tentamos explicar um pouco melhor o que é o Kafka e como ele funciona.
+
 Nome: Giovanni Marçon Rossi RA: 743541
+
 Nome: Washington Paes Marques da Silva RA: 620190
 
 ## Objetivo deste tutorial
