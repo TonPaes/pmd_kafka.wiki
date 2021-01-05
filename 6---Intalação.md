@@ -29,9 +29,24 @@ Para criar um novo tópico, você deve abrir um outro terminal, e neste terminal
 
 `bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic teste`
 
-Este comando irá iniciar um script que criará um novo tópico chamado "teste" com uma partição, fator de replicação 1 na porta 2181
+Este comando irá iniciar um script que criará um novo tópico chamado "teste" com uma partição, fator de replicação 1 na porta 2181. Agora para verificar que o tóppico foi criado, é possível executar o comando:
 
 `bin/kafka-topics.sh --list --zookeeper localhost:2181`
 
+Para listar todos os tópicos nesta porta.
 
+## Criando e recebendo mensagens
+Nesta parte final da instalação vamos mostrar como criar produtores e consumidores de mensagens. Utilizando o mesmo terminal do passo anterior, digite o comando:
+
+`bin/kafka-console-producer.sh --broker-list localhost:9092 --topic teste`
+
+Isso irá criar um novo produtor que ira utilizar o tópico teste e está na porta 9092. Depois de criar este novo produtor, todas as mensagens que você digitar nesta janela de terminal serão enviadas para o servidor e armazenadas no tópico teste. Mas mesmo digitando mensagens e as enviando para o tópico, não temos como visualizar (ou consumir) essas mensagens. Para resolvermos isso, basta criar um consumidor. 
+
+Abra outro terminal e vá para o diretório onde o Kafka foi instalado, agora digite o seguinte comando:
+
+`bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic teste --from-beginning`
+
+Este comando irá criar um consumidor na porta 9092 que consome mensagens do tópico teste. O último argumento do comando fala por onde o consumidor irá começar a consumir as mensagens, neste caso ele começará do início.
+
+Com isso, agora é possível mandar mensagens do produtor e ver elas chegando em tempo real para o consumidor.
 
