@@ -1,3 +1,5 @@
+![](https://github.com/TonPaes/pmd_kafka/blob/main/kafkar_scheme%20(1).png)
+
 ## Produtores.
 São os responsáveis por produzir mensagens(dados) e escreve-las para o _Kafka cluster_ em suas partições, produtores sabem em quais partições e escrever, mesmo quando a problemas com algum _broker_ no _cluster_.
 
