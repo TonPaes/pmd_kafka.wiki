@@ -1,5 +1,5 @@
-## Criando um ambiente para um produtor e um consumidor
-Neste exemplo vamos mostrar como criar um ambiente com um brooker e um consumidor e um produtor para observar alguns conceitos do Kafka
+## Exemplo 1 - Criando um ambiente para um produtor e um consumidor
+Neste exemplo vamos mostrar como criar um ambiente com um broker e um consumidor e um produtor para observar alguns conceitos do Kafka
 
 ### Iniciando um servidor Kafka e o Zookeper
 Com Kafka instalado, vá para o diretório (No nosso caso basta usar o comando `cd kafka_2.12-2.7.0` logo apś instalar o Kafka) e execute o comando:
@@ -38,4 +38,13 @@ Este comando irá criar um consumidor na porta 9092 que consome mensagens do tó
 
 Com isso, agora é possível mandar mensagens do produtor e ver elas chegando em tempo real para o consumidor.
 
-## Criando mais brookers
+## Exemplo 2 - Criando mais brokers
+Neste exemplo vamos mostrar como criar mais de um broker para simular uma situação real onde o Kafka seria utilizado. Para seguir este exemplo continue com os terminais do zookeper e do broker abertos, os outros dois terminais (produtor e consumidor) terminais não serão necessários.
+
+### Configurando e iniciando os novos brokers
+No repositório do
+
+### Criando o novo tópico e o replicando para todos os brokers
+
+## Exemplo 3 - Processando dados durante um fluxo
+
