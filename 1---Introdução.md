@@ -6,7 +6,7 @@ Nome: Giovanni Marçon Rossi - RA: 743541
 Nome: Washington Paes Marques da Silva - RA: 620190
 
 ## Objetivo deste tutorial
-Nosso objetivo é explicar como o Kafka funciona por trás das cortinas, mostrar as suas vantagens em relação a outros sistemas de processamento de dados massivos e também mostrar, através de exemplos, como que  utilizar o Kafka.
+Nosso objetivo é explicar como o _Kafka_ funciona por trás das cortinas, mostrar as suas vantagens em relação a outros sistemas de processamento de dados massivos e também mostrar, através de exemplos, como que  utilizar o _Kafka_.
 
 ## Um pouco sobre o que é Apache Kafka
-Kafka é uma plataforma de streaming de eventos open source. Ele recebe eventos de diversas plataformas diferentes, organiza todos em certos tópicos e distribui essas informações para outras aplicações ou até mesmo para outros Bancos de Dados para que estes dados sejam analisados. Kafka possui uma alta performance devido a como ela é estruturada, separando diversos brokers e tópicos para conseguir responder clientes e servidores quase que instantaneamente.
+_Kafka_ é uma plataforma de streaming de eventos open source. Ele recebe eventos de diversas plataformas diferentes, organiza todos em certos tópicos e distribui essas informações para outras aplicações ou até mesmo para outros Bancos de Dados para que estes dados sejam analisados. _Kafka_ possui uma alta performance devido a como ela é estruturada, separando diversos _brokers_ e tópicos para conseguir responder clientes e servidores quase que instantaneamente.
