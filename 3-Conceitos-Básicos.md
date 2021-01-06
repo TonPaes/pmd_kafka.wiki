@@ -22,4 +22,4 @@ Para garantir a resiliência de um _Kafka cluster_,  as partições de um tópic
 São os responsáveis por conter (server) as partições e suas réplicas
 
 ## Diagrama.
-![Diagrama representando os conceitos do Kafka e suas interações](https://github.com/TonPaes/pmd_kafka/blob/main/kafkar_scheme%20(1).png)
+![Diagrama representando os conceitos do Kafka e suas interações](https://github.com/TonPaes/pmd_kafka/blob/main/Imagens/Imagem%20-%20Conceitos%20b%C3%A1sicos.png)
