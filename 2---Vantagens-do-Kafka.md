@@ -1,11 +1,9 @@
-Vantagens do Kafka
+# Vantagens de se utilizar o Apache Kafka
+Devido a forma de como os tópicos e os brookers se organizam, é possível ter uma resposta quase que imediata quando uma informação é requisitada para o servidor. Por Kafka possuir diversos brookers diferentes, ele é 
+resiliente a falhas, ou seja, mesmo se um de seus clusters parar de funcionar, o sistema ainda irá persistir e processar dados. o que faz com que este seja um sistema com alta disponibilidade.
 
-Falaremos das vantagens de se utilizar o Kafka:
+Kafka também consegue monitorar eventos de certas aplicações, assim quando algum evento programado ocorre (como clicar em uma certa página de um site) esse evento será automaticamente enviado e processado pelo Kafka. Também é possível que o Kafka envie esses dados coletados para outras aplicações ou até mesmo outros Bancos de Dados. Além disso é possível que uma aplicação possua certos eventos onde o Kafka entre e colete os seus dados como ela mesma requisitar informações necessárias para o Kafka. Isso permite uma alta flexibilidade para o sistema, mantendo todos os dados em um único local onde todas as aplicações podem encontrar o que procuram.
 
-Monitorar requisições e registrar eventos, e métricas para serem usadas em análises a fim de produzir insights sobre o produto.
+Kafka possui uma implementação em seu sistema um pouco mais simples do que outros sistemas de streaming de Dados mais robustos, Kafka consegue fazer isso através de conectores. Estes conectores que ficam escutando por events em certas aplicações e os enviam para o tópico correto no servidor.
 
-Oferece todas as vantagens ditas acima, sem impactar na performance ao mesmo tempo que a implementação é fácil e oferece alta customização.
-
-Alguns casos de uso:
-
-Uber, Twitter, Linkedin, PicPay, Nubank, PagSeguro.
+O Kafka é um sistema bem otimizado e é utilizado por diversas empresas diferentes como a Uber que tem Kafka como parte crucial para a implementação de suas funcionalidades, pois depende que os seus clientes sejam conectados com os motoristas de uma maneira eficiente. Como diversos motoristas e diversos clientes estão sendo conectados ao tempo todo gerando alguns Terabytes por minuto, é importante que o sistema que suporta essa funcionalidade possua uma alta vazão de dados, e é isso que o Kafka possui.
