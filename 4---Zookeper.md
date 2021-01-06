@@ -1,1 +1,3 @@
-dasd
+O Zookeeper permite que processos distribuídos se coordenem entre-si através de um _name space_ de registros no Zookeeper que são chamados de _znodes_, muito parecidos com um sistema de arquivos. Mas diferente de sistemas de arquivos o Zookeeper tem proporciona um cliente com um vazão alta,  alta disponibilidade e acesso gerenciado. O aspecto de performance permite que o Zookeeper seja usado em sistemas distribuídos de larga escalam, a alta disponibilidade previne que ele seja um ponto de falha em um grande sistema, e o acesso gerenciado através dos _znodes_  permite sincronização.
+
+O Zookeeper serve como ferramenta para o Apache Kafka gerenciar os brokers em um cluster garantindo que propriedades de sistemas distribuídos necessárias para o funcionamento do cluster sejam mantidas como eleição de líder e detecção de falhas .
