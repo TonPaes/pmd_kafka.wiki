@@ -42,9 +42,30 @@ Com isso, agora é possível mandar mensagens do produtor e ver elas chegando em
 Neste exemplo vamos mostrar como criar mais de um broker para simular uma situação real onde o Kafka seria utilizado. Para seguir este exemplo continue com os terminais do zookeper e do broker abertos, os outros dois terminais (produtor e consumidor) terminais não serão necessários.
 
 ### Configurando e iniciando os novos brokers
-No repositório do
+No repositório do GitHub existem dois arquivos `server-1.properties` e `server-2.properties`, baixe esses arquivos e coloque eles na pasta config no diretório do seu Kafka. Esses arquivos possuem as configurações dos dois novos brokers que vamos criar, as configurações são mínimas como a mudança do ID de cada broker e a mudança no nome do log de cada broker.
+
+Após copiar os arquivos, abra dois novos terminais, vá para o seu diretório do Kafka e inicie os novos brokers com os comandos:
+
+`bin/kafka-server-start.sh config/server-1.properties`
+
+`bin/kafka-server-start.sh config/server-2.properties`
+
+Para iniciar o broker 1 e 2 respectivamente.
 
 ### Criando o novo tópico e o replicando para todos os brokers
+Agora que temos os três brokers vamos criar um novo tópico, este que será replicado entre os três brokers. Para fazer isso abra mais um terminal e digite o comando:
+
+`bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 3 --partitions 1 --topic meu-topico-replicado`
+
+Que irá criar o novo tópico nos brokers. Perceba que esse comando de criação de tópico, diferente do anterior possui o fator de replicação igual a 3, o que indica que ele será distribuído entre três brokers. Agora que conseguimos criar o tópico, podemos checar os status do seu novo tópico para ver se ele realmente está sendo replicado. Com o comando:
+
+`bin/kafka-topics.sh --describe --zookeeper localhost:2181 --topic meu-topico-replicado`
+
+Podemos ver uma tela como esta:
+(colocar print do terminal aqui waw)
+
+
+
 
 ## Exemplo 3 - Processando dados durante um fluxo
 
