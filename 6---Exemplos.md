@@ -4,7 +4,7 @@ Neste exemplo vamos mostrar como criar um ambiente com um brooker e um consumido
 ### Iniciando um servidor Kafka e o Zookeper
 Com Kafka instalado, vá para o diretório (No nosso caso basta usar o comando `cd kafka_2.12-2.7.0` logo apś instalar o Kafka) e execute o comando:
 
-´bin/zookeeper-server-start.sh config/zookeeper.properties´
+`bin/zookeeper-server-start.sh config/zookeeper.properties`
 
 Para iniciar o Zookeper. Após inciar o Zooekper, abra outro terminal (Não feche este terminal! Ele vai continuar aberto para conseguir gerenciar os consumidores que vamos criar) e vá novamente para o diretório do Kafka, agora digite este comando:
 
