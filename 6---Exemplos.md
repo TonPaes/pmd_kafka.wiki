@@ -61,11 +61,16 @@ Que irá criar o novo tópico nos brokers. Perceba que esse comando de criação
 
 `bin/kafka-topics.sh --describe --zookeeper localhost:2181 --topic meu-topico-replicado`
 
-Podemos ver uma tela como esta:
-(colocar print do terminal aqui waw)
+![](https://github.com/TonPaes/pmd_kafka/blob/main/Imagens/Imagem%20-%20Exemplo%202.png)
 
+É possível ver os status deste tópico. De acordo com o atributo 'replicas' é possível verificar que os brokers 0, 1 e 2 estão sendo usados para replicar este tópico. Também é possível verificar que o broker primário deste tópico é o broker 2. 
 
+Também é possível acessar este tópico com produtores e consumidores. Para fazer isso basta usar o comando:
 
+`bin/kafka-console-producer.sh --broker-list localhost:9092 --topic meu-topico-replicado`
 
-## Exemplo 3 - Processando dados durante um fluxo
+Para criar um produtor ou:
 
+`bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic meu-topico-replicado --from-beginning`
+
+Para criar um consumidor.
