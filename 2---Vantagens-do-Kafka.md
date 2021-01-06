@@ -1,5 +1,5 @@
 # Vantagens de se utilizar o Apache Kafka
-Devido a forma de como o Kafka é organizado, é possível ter uma resposta quase que imediata quando algum dado é requisitado para o servidor. Por Kafka possuir diversos clusters (brookers) diferentes, ele é 
+Devido a forma de como o Kafka é organizado, é possível ter uma resposta quase que imediata quando algum dado é requisitado para o servidor. Por Kafka possuir diversos clusters (brokers) diferentes, ele é 
 resiliente a falhas, assim, mesmo se um de seus clusters pare de funcionar, o sistema ainda irá persistir e continuar a processar dados. Isso torna o Kafka um sistema com alta disponibilidade.
 
 Kafka também consegue monitorar eventos de certas aplicações, assim quando algum evento programado ocorre (como clicar em uma certa página de um site) esse dado será automaticamente enviado e processado pelo Kafka. Também é possível que o Kafka envie esses dados coletados para outras aplicações ou até mesmo outros Bancos de Dados. Além disso é possível que uma aplicação possua estes eventos de coleta de dados e também tenha a habilidade de requisitar outros dados para o Kafka. Isso permite uma alta flexibilidade para o sistema, mantendo todos os dados em um único local onde todas as aplicações podem encontrar o que procuram.
