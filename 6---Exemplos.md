@@ -1,6 +1,7 @@
-# AHAHAHA
+## Criando um ambiente para um produtor e um consumidor
+Neste exemplo vamos mostrar como criar um ambiente com um brooker e um consumidor e um produtor para observar alguns conceitos do Kafka
 
-## Iniciando um servidor Kafka e o Zookeper
+### Iniciando um servidor Kafka e o Zookeper
 Com Kafka instalado, vá para o diretório (No nosso caso basta usar o comando `cd kafka_2.12-2.7.0` logo apś instalar o Kafka) e execute o comando:
 
 ´bin/zookeeper-server-start.sh config/zookeeper.properties´
@@ -11,7 +12,7 @@ Para iniciar o Zookeper. Após inciar o Zooekper, abra outro terminal (Não fech
 
 Para iniciar um servidor Kafka. Com isso temos um servidor e o Zookeper para gerenciar os tópicos e os consumidores que vamos criar.
 
-## Criando tópicos
+### Criando tópicos
 Para criar um novo tópico, você deve abrir um outro terminal, e neste terminal vá para o seu diretório onde o Kafka foi instalado e digite o comando:
 
 `bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic teste`
@@ -22,7 +23,7 @@ Este comando irá iniciar um script que criará um novo tópico chamado "teste" 
 
 Para listar todos os tópicos nesta porta. Com isso é possível ver que possuímos somente um tópico neste servidor, chamado "teste".
 
-## Criando e recebendo mensagens
+### Criando e recebendo mensagens
 Nesta parte da instalação vamos mostrar como criar produtores e consumidores de mensagens. Utilizando o mesmo terminal do passo anterior, digite o comando:
 
 `bin/kafka-console-producer.sh --broker-list localhost:9092 --topic teste`
@@ -37,3 +38,4 @@ Este comando irá criar um consumidor na porta 9092 que consome mensagens do tó
 
 Com isso, agora é possível mandar mensagens do produtor e ver elas chegando em tempo real para o consumidor.
 
+## Criando mais brookers
