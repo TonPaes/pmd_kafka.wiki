@@ -64,6 +64,15 @@ Que irá criar o novo tópico nos _brokers_. Perceba que esse comando de criaç�
 > ![](https://github.com/TonPaes/pmd_kafka/blob/main/Imagens/Imagem%20-%20Exemplo%202.png)
 > Figura 1.1: Terminal, figura teste xD
 
+<p align="center">
+  <b>Some Links:</b><br>
+  <a href="#">Link 1</a> |
+  <a href="#">Link 2</a> |
+  <a href="#">Link 3</a>
+  <br><br>
+  <img src="http://s.4cdn.org/image/title/105.gif">
+</p>
+
 É possível ver os _status_ deste tópico. De acordo com o atributo '_replicas_' é possível verificar que os _brokers_ 0, 1 e 2 estão sendo usados para replicar este tópico. Também é possível verificar que o _broker_ primário deste tópico é o broker 2. 
 
 Também é possível acessar este tópico com produtores e consumidores. Para fazer isso basta usar o comando:
