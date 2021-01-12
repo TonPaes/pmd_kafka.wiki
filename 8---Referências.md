@@ -7,3 +7,6 @@
     contents_video&upsellOrderOrigin=default_guest_learning
 4. Livro online explicando conceitos do funcionamento do _Kafka_:
     - https://jaceklaskowski.gitbooks.io/apache-kafka/content/
+
+## Figuras
+Todas as figuras usadas no tutorial são de autoria própria.
