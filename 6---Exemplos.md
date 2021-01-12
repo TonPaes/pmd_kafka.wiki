@@ -63,7 +63,7 @@ Que irá criar o novo tópico nos _brokers_. Perceba que esse comando de criaç�
 
 <p align="center">
 <img src="https://github.com/TonPaes/pmd_kafka/blob/main/Imagens/Imagem%20-%20Exemplo%202.png">
-Figura 1.1: ola que bonito meu
+<b>Figura 1.1: ola que bonito meu
 </p>
 
 É possível ver os _status_ deste tópico. De acordo com o atributo '_replicas_' é possível verificar que os _brokers_ 0, 1 e 2 estão sendo usados para replicar este tópico. Também é possível verificar que o _broker_ primário deste tópico é o broker 2. 
