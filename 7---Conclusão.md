@@ -1,8 +1,10 @@
-## Oque aprendemos
+## 7.1 Oque aprendemos
 Nesse tutorial, aprendemos sobre os conceitos importantes do Apache Kafka e outras tecnologias relacionadas a ele, instalamos o Kafka no Debian/linux e realizamos alguns exemplos curtos porém que trazem características importantes sobre como funciona como um todo.
-## Dificuldades
+
+## 7.2 Dificuldades
 As principais dificuldades estão no fato do Apache Kafka ser um sistema distribuído oque o torna por si só um assunto complexo e que exige um conhecimento prévio não exatamente trivial, nos esforçamos para manter (dentro do possível) esse tutorial auto contido, e também pra não se aprofundar muito nas questões envolvendo sistemas distribuídos, focando nas características funcionais do Kafka.
-## Próximos passos
+
+## 7.3 Próximos passos
 Tendo em mente que esse é um tutorial introdutório gostaríamos de sugerir fontes para que você continue aprendendo sobre o Apache Kafka
 > https://kafka.apache.org/documentation/
 
