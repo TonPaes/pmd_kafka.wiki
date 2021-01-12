@@ -12,4 +12,4 @@ Tendo em mente que esse é um tutorial introdutório gostaríamos de sugerir fon
 Sugerimos ler a documentação oficial do Kafka que é bem completa e organizada.
 
 
-Também sugerimos consultar as fontes que listamos na referencias (Principalmente os tutoriais no Linkedin), para explicações mais aprofundadas. 
+Também sugerimos consultar as fontes que listamos na referências (Principalmente os tutoriais no Linkedin), para explicações mais aprofundadas. 
