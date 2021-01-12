@@ -1,9 +1,9 @@
 ## 1.1 Quem somos nós
-Somos alunos da UFSCar Campus Sorocaba que estão cursando Ciência da Computação. Este é o nosso trabalho de processamento massivo de dados onde tentamos explicar um pouco melhor o que é o _Apache Kafka_ e como ele funciona.
+Somos alunos da UFSCar Campus Sorocaba que estão cursando Ciência da Computação. Este é o nosso trabalho de processamento massivo de dados ministrada pela Professora Doutora Sahudy Montenegro Gonzales onde tentamos explicar um pouco melhor o que é o _Apache Kafka_ e como ele funciona.
 
-Nome: Giovanni Marçon Rossi - RA: 743541
+### Nome: Giovanni Marçon Rossi - RA: 743541
 
-Nome: Washington Paes Marques da Silva - RA: 620190
+### Nome: Washington Paes Marques da Silva - RA: 620190
 
 ## 1.2 Objetivo deste tutorial
 Nosso objetivo é explicar como o _Kafka_ funciona por trás das cortinas, mostrar as suas vantagens em relação a outros sistemas de processamento de dados massivos e também mostrar, através de exemplos, como que  utilizar o _Kafka_.
