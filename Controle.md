@@ -1,10 +1,4 @@
 - enumerar as figs e explicar no texto sobre elas, por exemplo a fig do topico 3 é muito importante para relacionar os conceitos dados
-- a questao das referencias (fazer do jeito wikipedia) - nao enumerar no sumario mas linkar com as referencias na lista (enumerar a lista de refs): as referencias para serem referencias precisam ser citadas no texto
-- citacoes ao longo do texto (secao 2, 3,...)
-
-
-
-
 - na secao da pratica, em cada item vcs descrevam o cenário q vc vai testar antes de comecar a pratica, pode dar uma olhada no tutorial do G1, pode ser q ajude e tambem acrescentam as telas de como deve aparecer cada passo (facam um passo a passo numerado)
 - ^^Elaborar o tutorial de uma forma mais explicativa, com mais detalhes e figuras^^
 
@@ -20,3 +14,5 @@
 - acrescentar a fonte de onde tiraram as figs! (e quando nós que fizemos elas??)
 - corrigir: ", Caso a sua versão do Kafka", "Oque" + "?",  tutorial alto contido -> aUto (meu deus!), referencias (Principalmente..) -> referências (principalmente
 - na instalacao, ou logo na introducao podem deixar claro qual  a versao do kafka q estao usando para o tutorial
+- a questao das referencias (fazer do jeito wikipedia) - nao enumerar no sumario mas linkar com as referencias na lista (enumerar a lista de refs): as referencias para serem referencias precisam ser citadas no texto
+- citacoes ao longo do texto (secao 2, 3,...)
