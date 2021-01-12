@@ -1,7 +1,7 @@
-## Exemplo 1 - Criando um ambiente para um produtor e um consumidor
+## 6.1 Exemplo 1 - Criando um ambiente para um produtor e um consumidor
 Neste exemplo vamos mostrar como criar um ambiente com um _broker_ e um consumidor e um produtor para observar alguns conceitos do _Kafka_.
 
-### Iniciando um servidor _Kafka_ e o _Zookeper_
+### 6.1.1 Iniciando um servidor _Kafka_ e o _Zookeper_
 Com _Kafka_ instalado, vá para o diretório (No nosso caso basta usar o comando `cd kafka_2.12-2.7.0` logo apś instalar o _Kafka_) e execute o comando:
 
 `bin/zookeeper-server-start.sh config/zookeeper.properties`
@@ -12,7 +12,7 @@ Para iniciar o _Zookeper_. Após inciar o _Zooekper_, abra outro terminal (Não 
 
 Para iniciar um _broker_. Com isso temos um _broker_ e o _Zookeper_ para gerenciar os tópicos e os consumidores que vamos criar.
 
-### Criando tópicos
+### 6.1.2 Criando tópicos
 Para criar um novo tópico, você deve abrir um outro terminal, e neste terminal vá para o seu diretório onde o _Kafka_ foi instalado e digite o comando:
 
 `bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic teste`
@@ -23,7 +23,7 @@ Este comando irá iniciar um _script_ que criará um novo tópico chamado "teste
 
 Para listar todos os tópicos. Com isso é possível ver que possuímos somente um tópico neste _broker_, chamado "teste".
 
-### Criando e recebendo mensagens
+### 6.1.3 Criando e recebendo mensagens
 Nesta parte da instalação vamos mostrar como criar produtores e consumidores de mensagens. Utilizando o mesmo terminal do passo anterior, digite o comando:
 
 `bin/kafka-console-producer.sh --broker-list localhost:9092 --topic teste`
@@ -38,10 +38,10 @@ Este comando irá criar um consumidor na porta 9092 que consome mensagens do tó
 
 Com isso, agora é possível mandar mensagens do produtor e ver elas chegando em tempo real para o consumidor.
 
-## Exemplo 2 - Criando mais brokers
+## 6.2 Exemplo 2 - Criando mais brokers
 Neste exemplo vamos mostrar como criar mais de um broker para simular uma situação real onde o _Kafka_ seria utilizado. Para seguir este exemplo continue com os terminais do _Zookeper_ e do _broker_ abertos, os outros dois terminais (produtor e consumidor) terminais não serão necessários.
 
-### Configurando e iniciando os novos _brokers_
+### 6.2.1 Configurando e iniciando os novos _brokers_
 No repositório do GitHub existem dois arquivos `_server-1.properties_` e `_server-2.properties_`, baixe esses arquivos e coloque eles na pasta '_config_' no diretório do seu _Kafka_. Esses arquivos possuem as configurações dos dois novos brokers que vamos criar, as configurações são mínimas como a mudança do ID de cada broker e a mudança no nome do log de cada broker.
 
 Após copiar os arquivos, abra dois novos terminais, vá para o seu diretório do _Kafka_ e inicie os novos _brokers_ com os comandos:
@@ -52,7 +52,7 @@ Após copiar os arquivos, abra dois novos terminais, vá para o seu diretório d
 
 Para iniciar o _broker_ 1 e 2 respectivamente.
 
-### Criando o novo tópico e o replicando para todos os _brokers_
+### 6.2.2 Criando o novo tópico e o replicando para todos os _brokers_
 Agora que temos os três _brokers_ vamos criar um novo tópico, este que será replicado entre os três _brokers_. Para fazer isso abra mais um terminal e digite o comando:
 
 `bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 3 --partitions 1 --topic meu-topico-replicado`
