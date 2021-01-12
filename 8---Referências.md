@@ -1,8 +1,8 @@
- - Artigo do Medium explicando alguns conceitos básicos do Kafka:
+ - Artigo do Medium explicando alguns conceitos básicos do _Kafka_:
    - https://medium.com/@gabrielqueiroz/o-que-é-esse-tal-de-apache-kafka-a8f447cac028
- - Documentação oficial do Kafka:
+ - Documentação oficial do _Kafka_:
    - https://kafka.apache.org/documentation/#gettingStarted@
  - Curso do Linkedin:
    - https://www.linkedin.com/learning/kafka-essential-training/etl-is-dead-long-live-streams?autoplay=true&trk=learning-course_table-of-contents_video&upsellOrderOrigin=default_guest_learning
- - Livro online explicando conceitos do funcionamento do Kafka:
+ - Livro online explicando conceitos do funcionamento do _Kafka_:
    - https://jaceklaskowski.gitbooks.io/apache-kafka/content/
