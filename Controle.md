@@ -1,5 +1,3 @@
-- colocar o nome da disciplina /profa no cabeçalho do trabalho e seu nome (font++) e ufscar (etc)
-
 - enumerar as figs e explicar no texto sobre elas, por exemplo a fig do topico 3 é muito importante para relacionar os conceitos dados
 - a questao das referencias (fazer do jeito wikipedia) - nao enumerar no sumario mas linkar com as referencias na lista (enumerar a lista de refs): as referencias para serem referencias precisam ser citadas no texto
 - citacoes ao longo do texto (secao 2, 3,...)
@@ -23,3 +21,4 @@
 - termos em ingles formata em itálico =/
 - nao escrever palavras/termos no meio da frase capitalized, exemplo: Banco de Dados - (apenas para nomes proprios)
 - acrescentar secao de Requisitos mínimos para quem for executar este tutorial (na secao de instalacao)
+- colocar o nome da disciplina /profa no cabeçalho do trabalho e seu nome (font++) e ufscar (etc)
