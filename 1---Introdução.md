@@ -1,6 +1,8 @@
 ## 1.1 Quem somos nós
 Somos alunos da UFSCar Campus Sorocaba que estão cursando Ciência da Computação. Este é o nosso trabalho de processamento massivo de dados ministrada pela Professora Doutora Sahudy Montenegro Gonzales, onde tentamos explicar um pouco melhor o que é o _Apache Kafka_ e como ele funciona.
 
+### Integrantes do trabalho:
+
 ### Nome: Giovanni Marçon Rossi - RA: 743541
 
 ### Nome: Washington Paes Marques da Silva - RA: 620190
