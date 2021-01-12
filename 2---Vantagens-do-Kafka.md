@@ -1,4 +1,4 @@
-# Vantagens de se utilizar o _Apache Kafka_
+# 2.1 Vantagens de se utilizar o _Apache Kafka_
 Devido a forma de como o _Kafka_ é organizado, é possível ter uma resposta quase que imediata quando algum dado é requisitado para o servidor. Por _Kafka_ possuir diversos _clusters_ (_brokers_) diferentes, ele é 
 resiliente a falhas, assim, mesmo se um de seus _clusters_ pare de funcionar, o sistema ainda irá persistir e continuar a processar dados. Isso mostra que o _Kafka_ é um sistema com alta disponibilidade.
 
