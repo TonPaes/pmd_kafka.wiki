@@ -2,9 +2,8 @@
 - a questao das referencias (fazer do jeito wikipedia) - nao enumerar no sumario mas linkar com as referencias na lista (enumerar a lista de refs): as referencias para serem referencias precisam ser citadas no texto
 - citacoes ao longo do texto (secao 2, 3,...)
 
-- sugiro figura para o Zookeeper
 
-- acrescentar a fonte de onde tiraram as figs! (e quando nós que fizemos elas??)
+
 
 - na secao da pratica, em cada item vcs descrevam o cenário q vc vai testar antes de comecar a pratica, pode dar uma olhada no tutorial do G1, pode ser q ajude e tambem acrescentam as telas de como deve aparecer cada passo (facam um passo a passo numerado)
 - ^^Elaborar o tutorial de uma forma mais explicativa, com mais detalhes e figuras^^
@@ -21,3 +20,5 @@
 - acrescentar secao de Requisitos mínimos para quem for executar este tutorial (na secao de instalacao)
 - colocar o nome da disciplina /profa no cabeçalho do trabalho e seu nome (font++) e ufscar (etc)
 - "as suas vantagens em relação a outros sistemas de processamento"  vcs fazem alguma comparacao com outros q eu nao soube? rs na secao 2 tb evitem comparacoes, simplesmente falem do kafka
+- sugiro figura para o Zookeeper
+- acrescentar a fonte de onde tiraram as figs! (e quando nós que fizemos elas??)
