@@ -1,5 +1,5 @@
 # Instalando _Kafka_ no sou computador
-Nesta sessão vamos mostrar como instalar _Kafka_ versão 2.12-2.7.0 localmente em uma máquina Linux passo a passo.
+Nesta sessão vamos mostrar como instalar _Kafka_ versão 2.7.0 localmente em uma máquina Linux passo a passo.
 
 ## Requisitos mínimos
 * 4GB RAM.
