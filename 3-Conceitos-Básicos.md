@@ -25,4 +25,4 @@ São os responsáveis por conter (servidor) as partições e suas réplicas
 ## 3.7 Diagrama
 <p align="center">
 <img src="https://github.com/TonPaes/pmd_kafka/blob/main/Imagens/Imagem%20-%20Conceitos%20b%C3%A1sicos.png">
-<b>Figura 1: Diagrama representando os conceitos do Kafka</p>
+<b>Figura 1: Diagrama representando os conceitos do Kafka e suas interações</p>
