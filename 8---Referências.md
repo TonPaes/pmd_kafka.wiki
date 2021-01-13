@@ -3,8 +3,7 @@
 2. Documentação oficial do _Kafka_:
     - https://kafka.apache.org/documentation/#gettingStarted@
 3. Curso do Linkedin:
-    - https://www.linkedin.com/learning/kafka-essential-training/etl-is-dead-long-live-streams?autoplay=true&trk=learning-course_table-of- 
-    contents_video&upsellOrderOrigin=default_guest_learning
+    - https://www.linkedin.com/learning/kafka-essential-training/welcome
 4. Livro online explicando conceitos do funcionamento do _Kafka_:
     - https://jaceklaskowski.gitbooks.io/apache-kafka/content/
 
