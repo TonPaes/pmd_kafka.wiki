@@ -3,6 +3,17 @@ Neste exemplo vamos mostrar como criar um ambiente com um _broker_ e um consumid
 
 ### 6.1.1 Iniciando um servidor _Kafka_ e o _Zookeper_
 Primeiro vamos iniciar o _Zookeper_ em um terminal. Abra um terminal e vá para o diretório onde o _Kafka_ está instalado, no caso do exemplo da figura 3, temos que o _Kafka_ está instalado no caminho `~/Downloads/kafka_2.12-2.7.0`. Após abrir o diretório, digite o comando `bin/zookeeper-server-start.sh config/zookeeper.properties` (como visto na figura 3), este comando irá executar o _Zookeper_ para gerenciar todos os _brokers_ que criarmos. A figura 4 ilustra como o terminal irá estar após a execução do comando.
+
+<p align="center">
+<img src="https://github.com/TonPaes/pmd_kafka/blob/main/Imagens/Imagens%20-%20Exemplo%20-%20terminal%20Zookeper%20comando.png">
+<b>Figura 3: ola que bonito meu
+</p>
+
+<p align="center">
+<img src="https://github.com/TonPaes/pmd_kafka/blob/main/Imagens/Imagens%20-%20Exemplo%20-%20executando%20Zookeper.png">
+<b>Figura 4: ola que bonito meu
+</p>
+
 Com _Kafka_ instalado, vá para o diretório (No nosso caso basta usar o comando `cd kafka_2.12-2.7.0` logo apś instalar o _Kafka_) e execute o comando:
 
 
