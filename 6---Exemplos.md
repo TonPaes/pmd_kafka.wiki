@@ -45,7 +45,7 @@ Crie outro terminal, não se esqueça de manter os outros dois terminais abertos
 <img src="https://github.com/TonPaes/pmd_kafka/blob/main/Imagens/Imagens%20-%20Exeplo%20-%20cria%C3%A7%C3%A3o%20do%20t%C3%B3pico%20teste.png">
 </p>
 
-Agora para verificar se realmente esse tópico foi criado, é possível executar o comando: `bin/kafka-topics.sh --list --zookeeper localhost:2181`. O comando lista todos os tópicos criados e observando a figura 8, que é este comando executado em um terminal, podemos ver que ele possui como resultado o tópico teste.
+Agora para verificar se realmente esse tópico foi criado, é possível executar o comando: `bin/kafka-topics.sh --list --zookeeper localhost:2181`. O comando lista todos os tópicos criados e observando a figura 8, podemos verificar que existe o tópico "teste" que foi criado com a instrução anterior.
 
 <p align="center">
 <b>Figura 8: Verificação dos tópicos criados
