@@ -1,12 +1,12 @@
 ## 6.1 Exemplo 1 - Criando um ambiente para um produtor e um consumidor
-Neste exemplo vamos mostrar como criar um ambiente com um _broker_ e um consumidor e um produtor para observar alguns conceitos do _Kafka_.
+Neste exemplo vamos mostrar como criar um ambiente com um _broker_ e um consumidor e um produtor para observar alguns conceitos do _Kafka_. Um terminal irá executar o _Zookeper_, outro ira executar o _broker_ e outros dois terminais irão executar o consumidor e o produtor.
 
 ### 6.1.1 Iniciando um servidor _Kafka_ e o _Zookeper_
+Primeiro vamos iniciar o _Zookeper_ em um terminal. Abra um terminal e vá para o diretório onde o _Kafka_ está instalado, no caso do exemplo da figura 3, temos que o _Kafka_ está instalado no caminho `~/Downloads/kafka_2.12-2.7.0`. Após abrir o diretório, digite o comando `bin/zookeeper-server-start.sh config/zookeeper.properties` (como visto na figura 3), este comando irá executar o _Zookeper_ para gerenciar todos os _brokers_ que criarmos. A figura 4 ilustra como o terminal irá estar após a execução do comando.
 Com _Kafka_ instalado, vá para o diretório (No nosso caso basta usar o comando `cd kafka_2.12-2.7.0` logo apś instalar o _Kafka_) e execute o comando:
 
-`bin/zookeeper-server-start.sh config/zookeeper.properties`
 
-Para iniciar o _Zookeper_. Após inciar o _Zooekper_, abra outro terminal (Não feche este terminal! Ele vai continuar aberto para conseguir gerenciar os consumidores que vamos criar) e vá novamente para o diretório do _Kafka_, agora digite este comando:
+Após inciar o _Zooekper_, abra outro terminal (Não feche este terminal! Ele vai continuar aberto para conseguir gerenciar os consumidores que vamos criar) e vá novamente para o diretório do _Kafka_, agora digite este comando:
 
 `bin/kafka-server-start.sh config/server.properties`
 
