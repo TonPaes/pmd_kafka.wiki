@@ -1,3 +1,5 @@
+Nesta seção vamos mostrar dois exemplos que irão aplicar os conceitos básicos do _Kafka_, mais detalhe de cada exemplo pode ser visto em suas respectivas seções. [[3]](https://github.com/TonPaes/pmd_kafka/wiki/8---Refer%C3%AAncias)
+
 ## 6.1 Exemplo 1 - Criando um ambiente para um produtor e um consumidor
 Neste exemplo vamos mostrar como criar um ambiente com um _broker_ e um consumidor e um produtor para observar alguns conceitos do _Kafka_. Um terminal irá executar o _Zookeper_, outro ira executar o _broker_ e outros dois terminais irão executar o consumidor e o produtor. Os terminais abertos para o _broker_ e para o _Zookeper_ não serão fechados após o termino do exemplo 1, pois eles serão usados no próximo exemplo.
 
