@@ -75,18 +75,19 @@ Vamos criar um consumidor para verificar as mensagens enviadas, assim como envia
 Com isso, é possível fechar os terminais do consumidor e do produtor, mas não feche os terminais do _broker_ e do _Zookeper_, pois vamos utilizar eles a seguir no exemplo 2.
 
 ## 6.2 Exemplo 2 - Criando mais brokers
-Neste exemplo vamos mostrar como criar mais de um broker para simular uma situação real onde o _Kafka_ seria utilizado. Para seguir este exemplo continue com os terminais do _Zookeper_ e do _broker_ abertos, os outros dois terminais (produtor e consumidor) terminais não serão necessários.
+Neste exemplo vamos mostrar como criar mais de um broker para simular uma situação real onde o _Kafka_ seria utilizado. Para seguir este exemplo continue com os terminais do _Zookeper_ e do _broker_ abertos, os outros dois terminais (produtor e consumidor) não serão necessários.
 
 ### 6.2.1 Configurando e iniciando os novos _brokers_
 No repositório do GitHub existem dois arquivos `_server-1.properties_` e `_server-2.properties_`, baixe esses arquivos e coloque eles na pasta '_config_' no diretório do seu _Kafka_. Esses arquivos possuem as configurações dos dois novos brokers que vamos criar, as configurações são mínimas como a mudança do ID de cada broker e a mudança no nome do log de cada broker.
 
-Após copiar os arquivos, abra dois novos terminais, vá para o seu diretório do _Kafka_ e inicie os novos _brokers_ com os comandos:
+Após copiar os arquivos, abra dois novos terminais, vá para o seu diretório do _Kafka_ e inicie os novos _brokers_ com os comandos: `bin/kafka-server-start.sh config/server-1.properties` para o _broker_ 1 e: `bin/kafka-server-start.sh config/server-2.properties` para o _broker_ 2. A figura 11 e 12 mostram o terminal após a criação com sucesso dos dois novos _brokers_ respectivamente.
 
-`bin/kafka-server-start.sh config/server-1.properties`
+<p align="center">
+<b>Figura 10: Criação de um consumidor e o consumo de mensagens.
+<br><br>
+<img src="https://github.com/TonPaes/pmd_kafka/blob/main/Imagens/Imagens%20-%20Exemplo%20-%20cria%C3%A7%C3%A3o%20de%20um%20consumidor.png">
+</p>
 
-`bin/kafka-server-start.sh config/server-2.properties`
-
-Para iniciar o _broker_ 1 e 2 respectivamente.
 
 ### 6.2.2 Criando o novo tópico e o replicando para todos os _brokers_
 Agora que temos os três _brokers_ vamos criar um novo tópico, este que será replicado entre os três _brokers_. Para fazer isso abra mais um terminal e digite o comando:
